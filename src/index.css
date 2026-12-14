@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #0F172A;
+    background-color: #EFF3F7;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+}
+
+/* Atmospheric mineral alabaster-slate backdrop with subtle frosted depth */
+.mineral-canvas {
+  position: relative;
+  min-height: 100vh;
+  background-color: #EDF2F7;
+  background-image:
+    radial-gradient(at 12% 10%, rgba(27, 107, 147, 0.13) 0px, transparent 50%),
+    radial-gradient(at 88% 18%, rgba(217, 119, 6, 0.08) 0px, transparent 48%),
+    radial-gradient(at 72% 84%, rgba(16, 68, 96, 0.10) 0px, transparent 52%),
+    radial-gradient(at 18% 82%, rgba(100, 116, 139, 0.11) 0px, transparent 48%);
+  background-attachment: fixed;
+}
+
+.mineral-canvas::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.25;
+  background-image: radial-gradient(rgba(15, 23, 42, 0.09) 0.75px, transparent 0.75px);
+  background-size: 20px 20px;
+  z-index: 0;
+}
+
+/* Tactile Glassmorphism Surface */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-top-color: rgba(255, 255, 255, 0.95);
+  border-left-color: rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 8px 32px rgba(15, 23, 42, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.glass-panel-subtle {
+  background: rgba(255, 255, 255, 0.56);
+  backdrop-filter: blur(12px) saturate(130%);
+  -webkit-backdrop-filter: blur(12px) saturate(130%);
+  border: 1px solid rgba(203, 213, 225, 0.55);
+  border-top-color: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(10px) saturate(130%);
+  -webkit-backdrop-filter: blur(10px) saturate(130%);
+  border: 1px solid rgba(203, 213, 225, 0.65);
+}
+
+/* Comfortable reading column */
+.prose-width {
+  max-width: 72ch;
+}
+
+/* Prevent horizontal overflow on mobile */
+html, body {
+  overflow-x: hidden;
+}
